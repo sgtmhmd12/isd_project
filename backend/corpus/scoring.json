@@ -1,0 +1,26 @@
+{
+  "experience_keywords": {
+    "intern": 1,
+    "junior": 2,
+    "mid-level": 3,
+    "senior": 5,
+    "lead": 6,
+    "manager": 6
+  },
+  "education_keywords": {
+    "bachelor": 3,
+    "master": 5,
+    "phd": 6,
+    "engineering degree": 4,
+    "computer science": 4
+  },
+  "weights": {
+    "skills": 0.6,
+    "experience": 0.25,
+    "education": 0.15
+  },
+  "thresholds": {
+    "rookie": 45,
+    "pro": 70
+  }
+}

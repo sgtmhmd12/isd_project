@@ -1,0 +1,28 @@
+{
+  "roles": {
+    "Software Engineer": {
+      "required_skills": ["python", "javascript", "sql"],
+      "bonus_skills": ["react", "docker", "aws", "fastapi"]
+    },
+    "Backend Developer": {
+      "required_skills": ["python", "fastapi", "sql"],
+      "bonus_skills": ["docker", "postgresql", "linux"]
+    },
+    "Frontend Developer": {
+      "required_skills": ["javascript", "react", "html", "css"],
+      "bonus_skills": ["typescript", "vue"]
+    },
+    "Network Engineer": {
+      "required_skills": ["tcp/ip", "routing", "switching"],
+      "bonus_skills": ["firewall", "vpn", "linux"]
+    },
+    "Data Analyst": {
+      "required_skills": ["data analysis", "python", "sql"],
+      "bonus_skills": ["pandas", "numpy", "machine learning"]
+    },
+    "Cybersecurity Engineer": {
+      "required_skills": ["cybersecurity", "linux", "network"],
+      "bonus_skills": ["penetration testing", "siem", "firewall"]
+    }
+  }
+}

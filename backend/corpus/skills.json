@@ -1,0 +1,48 @@
+{
+  "skills": [
+    { "name": "python", "weight": 5 },
+    { "name": "java", "weight": 4 },
+    { "name": "c++", "weight": 4 },
+    { "name": "javascript", "weight": 4 },
+    { "name": "typescript", "weight": 3 },
+
+    { "name": "react", "weight": 4 },
+    { "name": "vue", "weight": 3 },
+    { "name": "angular", "weight": 3 },
+
+    { "name": "node.js", "weight": 4 },
+    { "name": "express", "weight": 3 },
+    { "name": "fastapi", "weight": 4 },
+    { "name": "django", "weight": 4 },
+    { "name": "flask", "weight": 3 },
+
+    { "name": "sql", "weight": 4 },
+    { "name": "mysql", "weight": 3 },
+    { "name": "postgresql", "weight": 4 },
+    { "name": "mongodb", "weight": 3 },
+
+    { "name": "docker", "weight": 4 },
+    { "name": "kubernetes", "weight": 3 },
+    { "name": "aws", "weight": 4 },
+    { "name": "azure", "weight": 3 },
+
+    { "name": "linux", "weight": 4 },
+    { "name": "bash", "weight": 3 },
+    { "name": "git", "weight": 3 },
+
+    { "name": "tcp/ip", "weight": 5 },
+    { "name": "routing", "weight": 4 },
+    { "name": "switching", "weight": 4 },
+    { "name": "firewall", "weight": 4 },
+    { "name": "vpn", "weight": 3 },
+
+    { "name": "machine learning", "weight": 5 },
+    { "name": "data analysis", "weight": 4 },
+    { "name": "pandas", "weight": 3 },
+    { "name": "numpy", "weight": 3 },
+
+    { "name": "cybersecurity", "weight": 5 },
+    { "name": "penetration testing", "weight": 4 },
+    { "name": "siem", "weight": 3 }
+  ]
+}
